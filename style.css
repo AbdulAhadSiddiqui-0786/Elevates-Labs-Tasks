@@ -58,10 +58,14 @@ body {
     padding: 50px;
     background: #f4f4f4;
 }
+#projects{
+    color: blue;
+
+}
 
 button {
     margin-top: 20px;
-    background: #190eed;
+    background: rgb(195, 27, 142);
     color: white;
     border: none;
     padding: 10px 20px;
